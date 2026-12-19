@@ -1,2 +1,5 @@
-config.bat
 node_modules
+!.env.example
+!.env.*.example
+.secrets/
+config.bat
